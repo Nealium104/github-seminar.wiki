@@ -20,3 +20,7 @@ In many wikis that use markdown, you can do internal linking, for example the ho
 
 ## Linking Externally
 You can also link to external resources, for example if you have a question, you can search [google](https://google.com) for an answer.
+
+# Text Decoration
+You can also decorate your text like many rich text editors by wrapping your content in certain characters.
+* For **bold**, just wrap your phrase/word in double asterisks ** `like **so**`
