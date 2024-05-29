@@ -2,7 +2,7 @@
 Markdown is technically speaking a markup language similar to HTML where there are essentially some extra characters that will be used to convey the structure of the document. I’ll be going through some of the basics here.
 
 # Headings
-Headings are communicated through the number of “#” characters before the title. E.g., “# Heading 1” You can nest these to differentiate your content.
+Headings are communicated through the number of “#” characters before the title. E.g., “# Heading 1” You can nest these to differentiate your content. Most of the time, the thing interpreting your markdown will make the headings progressively smaller, and in some cases, they’ll even change the colors to make it easier to differentiate between headings.
 ```markdown
 # This is the syntax for making a top level heading
 This is the most important content.
@@ -12,9 +12,6 @@ The headings can get down to 6 levels deep.
 
 ###### This is a sixth level heading
 ```
-
-####### This is a 6th heading
-
 # Linking
 In many wikis, you can link to other resources. There is usually a different system for linking internally and externally.
 
