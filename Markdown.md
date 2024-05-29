@@ -13,6 +13,8 @@ The headings can get down to 6 levels deep.
 ###### This is a sixth level heading
 ```
 
+###### This is a 6th heading
+
 # Linking
 In many wikis, you can link to other resources. There is usually a different system for linking internally and externally.
 
