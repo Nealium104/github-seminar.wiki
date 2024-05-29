@@ -1,0 +1,8 @@
+# What is this?
+Markdown is technically speaking a markup language similar to HTML where there are essentially some extra characters that will be used to convey the structure of the document. I’ll be going through some of the basics here.
+
+# Headings
+Headings are communicated through the number of “#” characters before the title. E.g., “# Heading 1” You can nest these to differentiate your content.
+
+# Linking Internally
+In many wikis that use markdown, you can do internal linking, for example the homepage of this wiki is [github], and you can view the page on [issues] if you click that link. These are just “\issues”
