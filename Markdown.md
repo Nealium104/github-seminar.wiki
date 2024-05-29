@@ -27,15 +27,11 @@ You can also decorate your text like many rich text editors by wrapping your con
 * _For italics_, wrap your phrase/word in single underlines `_like this_`
 
 # Making Lists
-Lists have a couple options. First, you can
-- Do thing
-- Do other thing
+Lists have a couple options. First, you can start a line with hyphens, or you can start a line with asterisks.
+- [x] Do thing
+- [ ] Do other thing
 - Do third thing
 
-* Do thing
-* Do other thing
-* Do third thing
-
-* Do thing
-  * Do second thing
+* [x] Do thing
+* [ ] Do other thing
 * Do third thing
