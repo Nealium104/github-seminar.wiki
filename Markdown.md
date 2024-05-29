@@ -22,5 +22,7 @@ In many wikis that use markdown, you can do internal linking, for example the ho
 You can also link to external resources, for example if you have a question, you can search [google](https://google.com) for an answer.
 
 # Text Decoration
-You can also decorate your text like many rich text editors by wrapping your content in certain characters.
-* For **bold**, just wrap your phrase/word in double asterisks ** `like **so**`
+You can also decorate your text like many rich text editors by wrapping your content in certain characters. This tends to be one of the most variable parts of using markdown, but the following is a guide for GitHub specifically:
+* **For bold**, just wrap your phrase/word in double asterisks `**like this**`
+* _For italics_, wrap your phrase/word in single underlines `_like this_`
+
