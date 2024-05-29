@@ -5,4 +5,4 @@ Markdown is technically speaking a markup language similar to HTML where there a
 Headings are communicated through the number of “#” characters before the title. E.g., “# Heading 1” You can nest these to differentiate your content.
 
 # Linking Internally
-In many wikis that use markdown, you can do internal linking, for example the homepage of this wiki is [[github]], and you can view the page on [issues] if you click that link. These are just “\issues”
+In many wikis that use markdown, you can do internal linking, for example the homepage of this wiki is [[github]], and you can view the page on [[issues]] if you click that link. These are just “\[[issues]]”
