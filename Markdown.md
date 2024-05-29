@@ -39,4 +39,4 @@ Lists have a couple options. First, you can start a line with hyphens, or you ca
 ## Making Checklists
 In addition, you can make checklists by appending a [ ] to your list item. And you can check the box through the UI once it’s been rendered, or you can check it by writing [x] instead of an empty box. Important to note, you need _something_ to be in the box. Whether it’s checked with an x or left open is up to the user.
 - [x] Make a box
-* [ ] But don’t check the second one
+* [ ] But don’t check the second one (you can’t check it unless you have write privileges)
