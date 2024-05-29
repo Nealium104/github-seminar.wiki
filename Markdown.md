@@ -28,6 +28,7 @@ You can also decorate your text like many rich text editors by wrapping your con
 
 # Making Lists
 Lists have a couple options. First, you can start a line with hyphens, or you can start a line with asterisks. In either case you will get the same result.
+
 `- Do thing`
 - Do other thing
 - Do third thing
