@@ -27,11 +27,16 @@ You can also decorate your text like many rich text editors by wrapping your con
 * _For italics_, wrap your phrase/word in single underlines `_like this_`
 
 # Making Lists
-Lists have a couple options. First, you can start a line with hyphens, or you can start a line with asterisks.
-- [x] Do thing
-- [ ] Do other thing
+Lists have a couple options. First, you can start a line with hyphens, or you can start a line with asterisks. In either case you will get the same result.
+`- Do thing`
+- Do other thing
 - Do third thing
 
-* [x] Do thing
-* [ ] Do other thing
+`* Do thing`
+* Do other thing
 * Do third thing
+
+## Making Checklists
+In addition, you can make checklists by appending a [ ] to your list item. And you can check the box through the UI once it’s been rendered, or you can check it by writing [x] instead of an empty box.
+- [x] Make a box
+* [] But don’t check the second one
