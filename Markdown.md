@@ -26,3 +26,16 @@ You can also decorate your text like many rich text editors by wrapping your con
 * **For bold**, just wrap your phrase/word in double asterisks `**like this**`
 * _For italics_, wrap your phrase/word in single underlines `_like this_`
 
+# Making Lists
+Lists have a couple options. First, you can
+- Do thing
+- Do other thing
+- Do third thing
+
+* Do thing
+* Do other thing
+* Do third thing
+
+* Do thing
+  * Do second thing
+* Do third thing
