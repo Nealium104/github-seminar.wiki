@@ -1,2 +1,2 @@
 # Welcome
-This wiki serves as a little overview of some of the GitHub collaboration features.
+This wiki serves as a little overview of some of the GitHub collaboration features. To the right you can find some links to things like the [[issues]], what [[markdown]] is and some other useful things.
