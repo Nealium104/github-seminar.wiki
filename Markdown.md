@@ -16,7 +16,7 @@ The headings can get down to 6 levels deep.
 In many wikis, you can link to other resources. There is usually a different system for linking internally and externally.
 
 ## Linking Internally
-In many wikis that use markdown, you can do internal linking, for example the homepage of this wiki is [[github]], and you can view the page on [[issues]] if you click that link.
+In many wikis that use markdown, you can do internal linking, for example the homepage of this wiki is [[home]], and you can view the page on [[issues]] if you click that link.
 
 ## Linking Externally
 You can also link to external resources, for example if you have a question, you can search [google](https://google.com) for an answer.
