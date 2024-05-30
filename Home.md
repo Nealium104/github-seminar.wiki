@@ -1,1 +1,2 @@
-Welcome to the github-seminar wiki!
+# Welcome
+This wiki serves as a little overview of some of the GitHub collaboration features.
